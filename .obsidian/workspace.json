@@ -11,13 +11,28 @@
             "id": "506486bb2e1c57b2",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Clippings/Microsoft Teams.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Microsoft Teams"
+            }
+          },
+          {
+            "id": "4e9c22700be35869",
+            "type": "leaf",
+            "state": {
+              "type": "full-calendar-view",
+              "state": {},
+              "icon": "calendar-glyph",
+              "title": "Calendar"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -29,6 +44,7 @@
       {
         "id": "38a68ab0b18db2f9",
         "type": "tabs",
+        "dimension": 53.892944038929436,
         "children": [
           {
             "id": "d94a58c907abf8fa",
@@ -76,10 +92,27 @@
             }
           }
         ]
+      },
+      {
+        "id": "8a11b12c79477dcc",
+        "type": "tabs",
+        "dimension": 46.10705596107056,
+        "children": [
+          {
+            "id": "153334db75cbc8c7",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 255.89999389648438
+    "width": 279.1000061035156
   },
   "right": {
     "id": "4156926ec12609c0",
@@ -143,16 +176,6 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
-          },
-          {
-            "id": "153334db75cbc8c7",
-            "type": "leaf",
-            "state": {
-              "type": "calendar",
-              "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
-            }
           }
         ],
         "currentTab": 3
@@ -211,8 +234,11 @@
       "obsidian-full-calendar:Open Full Calendar": false
     }
   },
-  "active": "57d7fac175f48926",
+  "active": "4e9c22700be35869",
   "lastOpenFiles": [
+    "Calendar/2026-12-18 Báo cáo thực tập chuyên ngành.md",
+    "Clippings/HỆ THỐNG ĐĂNG KÝ MÔN HỌC TRỰC TUYẾN 1.md",
+    "Clippings/HỆ THỐNG ĐĂNG KÝ MÔN HỌC TRỰC TUYẾN.md",
     "00_Inbox/Ideas/2026-11-26-09-57-34.md",
     "00_Inbox/Ideas/2026-11-23-01-00-53.md",
     "00_Inbox/Ideas/2026-11-23-01-00-16.md",
@@ -223,8 +249,6 @@
     "02_Projects/Graph Neural Network x Problem Solving by Search.md",
     "03_Areas/Daily Notes/2026-11-27-12-34.md",
     "03_Areas/Daily Notes/2026-11-22.md",
-    "Clippings/HỆ THỐNG ĐĂNG KÝ MÔN HỌC TRỰC TUYẾN.md",
-    "Clippings/HỆ THỐNG ĐĂNG KÝ MÔN HỌC TRỰC TUYẾN 1.md",
     "Clippings/Microsoft Teams.md",
     "Calendar/2026-12-01 Nộp đơn xin làm khóa luận tốt nghiệp.md",
     "Calendar/2026-12-01 Quay clip dataset.md",
@@ -242,7 +266,6 @@
     "06_Archives/Dashboard.md",
     "06_Archives",
     "04_Resources/Machine_Learning/Machine learning - thuật toán học.md",
-    "04_Resources/Tools/Streamlit.md",
     "04_Resources/Tools",
     "04_Resources/Machine_Learning",
     "04_Resources/General",
