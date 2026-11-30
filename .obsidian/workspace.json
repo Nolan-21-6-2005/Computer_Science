@@ -11,14 +11,10 @@
             "id": "b68a07c4073c29c8",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Clippings/Microsoft Teams.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Microsoft Teams"
+              "title": "New tab"
             }
           }
         ]
@@ -214,10 +210,11 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "b68a07c4073c29c8",
+  "active": "d94a58c907abf8fa",
   "lastOpenFiles": [
-    "Clippings/Microsoft Teams 1.md",
+    "04_Resources/Computer_Vision/Cách mạng neuron tích chập hoạt động.md",
     "Clippings/Microsoft Teams.md",
+    "Clippings/Microsoft Teams 1.md",
     "Clippings",
     "04_Logs/Sessions/2026-11-26_09-59_deep_work.md",
     "conflict-files-obsidian-git.md",
@@ -236,7 +233,6 @@
     "04_Resources/General/Góp ý 11-11-2026.md",
     "04_Resources/Computer_Vision/Sự thay đổi của feature map sau các lớp tích chập.md",
     "04_Resources/Computer_Vision/Cách neural network biết được nó cần nhận biết các đặc trưng gì của ảnh.md",
-    "04_Resources/Computer_Vision/Cách mạng neuron tích chập hoạt động.md",
     "04_Resources/Computer_Vision/Convolution Neural Networks.md",
     "04_Resources/Tools",
     "04_Resources/Machine_Learning",
