@@ -37,16 +37,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Clippings/HỆ THỐNG ĐĂNG KÝ MÔN HỌC TRỰC TUYẾN.md",
-                "mode": "preview",
+                "file": "00_Inbox/Zero Mind không ứng dụng công nghệ hiện có rộng rãi.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "HỆ THỐNG ĐĂNG KÝ MÔN HỌC TRỰC TUYẾN"
+              "title": "Zero Mind không ứng dụng công nghệ hiện có rộng rãi"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -248,13 +248,15 @@
       "obsidian-full-calendar:Open Full Calendar": false
     }
   },
-  "active": "4e9c22700be35869",
+  "active": "b12ecef2496dfaca",
   "lastOpenFiles": [
-    "Calendar/2026-12-03 Làm dự án phần mềm nhận diện trái cây hỏng hoặc tốt.md",
-    "Calendar/2026-12-01 Test model EduWatch.md",
+    "Clippings/HỆ THỐNG ĐĂNG KÝ MÔN HỌC TRỰC TUYẾN.md",
+    "00_Inbox/Zero Mind không ứng dụng công nghệ hiện có rộng rãi.md",
     "Clippings/HỆ THỐNG ĐĂNG KÝ MÔN HỌC TRỰC TUYẾN 1.md",
     "Clippings/Microsoft Teams.md",
-    "Clippings/HỆ THỐNG ĐĂNG KÝ MÔN HỌC TRỰC TUYẾN.md",
+    "Untitled.md",
+    "Calendar/2026-12-03 Làm dự án phần mềm nhận diện trái cây hỏng hoặc tốt.md",
+    "Calendar/2026-12-01 Test model EduWatch.md",
     "Calendar/2026-12-18 Báo cáo thực tập chuyên ngành.md",
     "00_Inbox/Ideas/2026-11-26-09-57-34.md",
     "00_Inbox/Ideas/2026-11-23-01-00-53.md",
@@ -276,8 +278,6 @@
     "Clippings",
     "04_Logs/Sessions/2026-11-26_09-59_deep_work.md",
     "conflict-files-obsidian-git.md",
-    "04_Logs/Sessions/2026-11-18_08-00_research_review.md",
-    "06_Archives/To_Review/EduWatch (planning copy).md",
     "06_Archives/To_Review",
     "06_Archives",
     "04_Resources/Tools",

@@ -1,0 +1,4 @@
+Zero Mind dù sở hữu công nghệ tối tân nhưng không ứng dụng rộng rãi mà chỉ trao đổi, hoạt động ngầm là vì: 
+- Họ không cố ý phô chương công nghệ để tránh có kẻ nhòm ngó đến gây nguy cơ mất trật tự xã hội.
+- Họ sử dụng công nghệ không phải để cải thiện đời sống của người dân, những gì mà họ đang làm vốn đã gây hại hơn là được lợi khi cố tạo ra vũ khí từ ý niệm. Vậy nên, công nghệ của họ không được ứng dụng rộng rãi dù nó thể ứng dụng nó một phần.
+- Nếu ứng dụng vào thực tế để cải thiện đời sống của người dân thì đây sẽ là một thử thách vì để sử dụng một thứ như vậy thì con người cần kiểm soát ý niệm rất tốt mà nếu như đã kiểm soát ý niệm tốt, tức con người hiểu ra giá trị thực sự của bản thân không chỉ nằm ở vật chất thì dường như Zero Mind sẽ mất đi nguồn thử nghiệm vũ khí.
