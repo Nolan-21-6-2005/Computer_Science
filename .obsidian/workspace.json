@@ -22,16 +22,6 @@
             }
           },
           {
-            "id": "4e9c22700be35869",
-            "type": "leaf",
-            "state": {
-              "type": "full-calendar-view",
-              "state": {},
-              "icon": "calendar-glyph",
-              "title": "Calendar"
-            }
-          },
-          {
             "id": "b12ecef2496dfaca",
             "type": "leaf",
             "state": {
@@ -46,7 +36,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -58,7 +48,6 @@
       {
         "id": "38a68ab0b18db2f9",
         "type": "tabs",
-        "dimension": 53.892944038929436,
         "children": [
           {
             "id": "d94a58c907abf8fa",
@@ -103,23 +92,6 @@
               },
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
-            }
-          }
-        ]
-      },
-      {
-        "id": "8a11b12c79477dcc",
-        "type": "tabs",
-        "dimension": 46.10705596107056,
-        "children": [
-          {
-            "id": "153334db75cbc8c7",
-            "type": "leaf",
-            "state": {
-              "type": "calendar",
-              "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
             }
           }
         ]
@@ -248,7 +220,7 @@
       "obsidian-full-calendar:Open Full Calendar": false
     }
   },
-  "active": "b12ecef2496dfaca",
+  "active": "d94a58c907abf8fa",
   "lastOpenFiles": [
     "Clippings/HỆ THỐNG ĐĂNG KÝ MÔN HỌC TRỰC TUYẾN.md",
     "00_Inbox/Zero Mind không ứng dụng công nghệ hiện có rộng rãi.md",
