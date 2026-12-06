@@ -10,6 +10,5 @@
     "action_button",
     "workspace-checkbox"
   ],
-  "theme": "obsidian",
-  "accentColor": "#ce7227"
+  "theme": "obsidian"
 }
