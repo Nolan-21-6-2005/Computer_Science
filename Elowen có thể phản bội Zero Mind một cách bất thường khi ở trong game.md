@@ -1,0 +1,1 @@
+Một số trường hợp trong game người chơi có thể chọn một trong số các nhân vật được coi là phản diện để chơi một số màn chơi với mục tiêu là tấn công các nhân vật phản diện cùng phe. Điều này đặt ra một kiểu logic đó là có những kiểu nhân vật có thể dù đang ở phe này nhưng lại có thể linh hoạt tạm thời chuyển phe nếu đạt được một lợi ích nào đó.
